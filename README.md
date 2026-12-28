@@ -2,6 +2,10 @@
 
 Minimalist standalone video terminal designed in 2012.
 
+**Firmware · 1 May 2020** — The archived build toggles RF0 for timing tests. The video line routine is present but interrupts are disabled.
+
+[Explore the firmware and execution diagram](Firmware/) · [Open the main assembly file](Firmware/CControler%20011-004VaizMon001.asm) · [Derinimo užrašai lietuviškai](Firmware/DERINIMAS.md)
+
 ## Hardware
 
 - PIC16F1947 microcontroller
