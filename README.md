@@ -28,7 +28,7 @@ data visualization.
 
 ## Documentation
 
-[Original schematic (PDF)](Hardware/VGA%2064.pdf)
+[Original schematic (PDF)](Hardware/VGA%20642.pdf)
 
 ## Author
 
